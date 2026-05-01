@@ -1,0 +1,38 @@
+# Environment files - never commit real secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+venv/
+env/
+ENV/
+.venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+
+# Logs and local output
+*.log
+backend/*.log
+frontend/*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local media / large files
+*.mp4
+*.mov
+*.avi
